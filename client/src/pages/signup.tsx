@@ -22,6 +22,7 @@ const Signup = () => {
       });
       router.push("/login");
     } catch (err) {
+      console.error(err);
       alert("入力内容が正しくありません。");
     }
   };

@@ -4,8 +4,8 @@ import React, { ReactNode, useContext, useEffect, useState } from "react";
 interface AuthContextType {
   user: null | {
     id: number;
-    username: String;
-    email: String;
+    username: string;
+    email: string;
   };
   login: (token: string) => void;
   logout: () => void;
